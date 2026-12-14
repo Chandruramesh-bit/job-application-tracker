@@ -33,4 +33,10 @@ All queries use `PreparedStatement` to prevent SQL injection, and connections ar
 
 ## How to Run
 1. Install Java (JDK 11+) and MySQL.
-2.
+2. Run `sql/schema.sql` in MySQL to create the database and sample data.
+3. Download [MySQL Connector/J](https://dev.mysql.com/downloads/connector/j/) and add the `.jar` to your project libraries.
+4. Open `src/com/jobtracker/db/DBConnection.java` and set your MySQL password.
+5. Run `com.jobtracker.Main`.
+
+## Author
+Chandru Ramesh
