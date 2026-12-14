@@ -39,4 +39,4 @@ All queries use `PreparedStatement` to prevent SQL injection, and connections ar
 5. Run `com.jobtracker.Main`.
 
 ## Author
-Chandru Ramesh
+Chandru R
